@@ -1,31 +1,27 @@
 # Mahmud Hasan
 
-**Founder, Devora Labs** — I build web products, HTML5 games and e-commerce tools.
+**Founder, Devora Labs** — I build AI-powered apps, scripts, web apps and developer skills.
 
 Based in Dammam, Saudi Arabia · Building for Bangladesh and the web
 
 ## What I build
 
-- **HTML5 games** — single-file, instant-loading browser games with physics, levels and star ratings
-- **Web apps & tools** — dashboards, QR/brand hubs, license-key digital product stores
-- **E-commerce** — Gearaboo, a Bangladesh-market online shop (WordPress / WooCommerce)
+- **AI apps & agents** — AI products and agent workflows that do real work, not demos
+- **Scripts & automation** — tools that remove repetitive work and connect systems together
+- **Web apps & dashboards** — fast, practical products, brand hubs and e-commerce systems
+- **Skills & MCP tools** — developer skills, MCP servers and bridges that give AI new abilities
 
-## Featured work
+## Featured
 
-- 🎮 **[Smash Shot](https://github.com/Mahmud-Craft/smash-shot-poki)** — physics slingshot demolition puzzle, 300 levels across 10 chapters. [▶ Play it](https://mahmud-craft.github.io/smash-shot-poki/)
-- 🛒 **[Gearaboo](https://gearaboo.com)** — online shop for gaming gear and accessories in Bangladesh
-- 🧪 **Devora Labs** — digital products: apps, websites, plugins and developer tools
+- **Devora Labs** — my studio for AI products, automation and web systems
+- **[Gearaboo](https://gearaboo.com)** — e-commerce system for the Bangladesh market
+- **Business QR Studio** — private product: QR and brand hub tooling for businesses
+- **[hermes-bridge](https://github.com/Mahmud-Craft/hermes-bridge)** — connect AI assistants to an Android device via MCP
 
-## Tech I work with
+## Tech
 
-`JavaScript` `TypeScript` `HTML5 Canvas` `Kotlin` `Java` `WordPress / WooCommerce` `Cloudflare Workers` `GitHub Pages`
+JavaScript · HTML5 · Node.js · MCP · AI agents · automation · WordPress / WooCommerce
 
 ## Currently
 
-- Shipping browser games to web game portals
-- Growing Gearaboo and the Devora Labs product line
-- Learning in public — every project here is something real I built and deployed
-
----
-
-*Open to collaboration on web games, e-commerce and developer tools.*
+Building big AI products and improving AI workflows — more apps, scripts, skills and tools are on the way.
